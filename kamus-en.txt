@@ -1,4 +1,4 @@
-#v1 English; hermitdave/FrequencyWords 2018, CC-BY-SA 4.0
+#v2 English; hermitdave/FrequencyWords 2018, CC-BY-SA 4.0
 you	1000000
 the	790676
 to	594000

@@ -1,4 +1,4 @@
-#v1 Indonesia; hermitdave/FrequencyWords 2018, CC-BY-SA 4.0
+#v2 Indonesia; hermitdave/FrequencyWords 2018, CC-BY-SA 4.0
 aku	1000000
 kau	694616
 yang	614601
